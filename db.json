@@ -1,0 +1,52 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Future of Fintech",
+      "category": [
+        "FINANCE",
+        "TECH"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services",
+      "date": "2026-01-11T09:12:45.120Z",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "content": "Full blog content... This is the detailed content of the blog post about the future of Fintech. It discusses the impact of Artificial Intelligence and Blockchain technology on traditional banking and financial services."
+    },
+    {
+      "id": "2",
+      "title": "Revolutionizing Healthcare with AI",
+      "category": [
+        "HEALTH",
+        "AI"
+      ],
+      "description": "How predictive analytics and machine learning are transforming patient care and diagnosis.",
+      "date": "2026-01-15T10:30:00.000Z",
+      "coverImage": "https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg",
+      "content": "Artificial Intelligence is making waves in healthcare. From diagnosing diseases with higher accuracy to personalizing treatment plans, AI is at the forefront of medical innovation. This article explores key areas where AI is making a difference..."
+    },
+    {
+      "id": "3",
+      "title": "Sustainable Living Guidelines",
+      "category": [
+        "LIFESTYLE",
+        "GREEN"
+      ],
+      "description": "Practical tips for reducing your carbon footprint and adopting an eco-friendly lifestyle.",
+      "date": "2026-01-17T08:15:00.000Z",
+      "coverImage": "https://images.pexels.com/photos/1072824/pexels-photo-1072824.jpeg",
+      "content": "Sustainability is more than just a trend; it's a necessity. Simple changes in our daily routine, like reducing plastic usage, conserving water, and choosing sustainable products, can have a massive impact on the environment..."
+    },
+    {
+      "id": "4",
+      "title": "Modern Web Development Stack",
+      "category": [
+        "CODING",
+        "TECH"
+      ],
+      "description": "A deep dive into React 19, Tailwind CSS v4, and TypeScript patterns for 2026.",
+      "date": "2026-01-19T14:20:00.000Z",
+      "coverImage": "https://images.pexels.com/photos/270404/pexels-photo-270404.jpeg",
+      "content": "The web development landscape evolves rapidly. With the release of React 19 and Tailwind v4, developers have powerful new tools at their disposal. This guide covers the essential patterns and practices for building modern, scalable web applications..."
+    }
+  ]
+}
